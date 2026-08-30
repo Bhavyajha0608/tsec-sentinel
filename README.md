@@ -1,6 +1,8 @@
 # 🛡️ TSEC Sentinel — AI-Based Drop-Out Prediction & Counselling Dashboard
 *(Built for Thadomal Shahani Engineering College — TSEC, Bandra West, Mumbai)*
 
+### 🌐 Live Preview
+* **Access the live web app here:** [https://tsec-sentinel-production.up.railway.app](https://tsec-sentinel-production.up.railway.app)
 ---
 
 ## 🌟 Overview & Problem Statement
