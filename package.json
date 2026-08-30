@@ -1,0 +1,22 @@
+{
+  "name": "tsec-sentinel",
+  "version": "2.0.0",
+  "description": "TSEC Sentinel — AI-Based Drop-Out Prediction & Counselling Dashboard",
+  "scripts": {
+    "start": "node server/server.js",
+    "build": "cd client && npm run build",
+    "seed": "node server/seed.js",
+    "dev:server": "node server/server.js",
+    "dev:client": "cd client && npm run dev",
+    "install:all": "cd server && npm install && cd ../client && npm install"
+  },
+  "keywords": [
+    "tsec",
+    "dropout-prediction",
+    "student-welfare",
+    "counselling-dashboard",
+    "ai-early-warning"
+  ],
+  "author": "Google Antigravity for TSEC",
+  "license": "MIT"
+}
